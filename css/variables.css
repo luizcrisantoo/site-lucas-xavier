@@ -1,0 +1,33 @@
+/* Paleta dos destaques do Instagram do Dr. Lucas Xavier (verde-sálvia com ícones brancos) */
+:root {
+  --brand: #6b8d61;
+  --brand-strong: #4b6a44;   /* botões: contraste AA com branco */
+  --brand-deep: #3a5535;
+  --gold: #dcebd3;           /* destaque em fundo escuro */
+  --accent: #8fb083;
+  --wine: #23331f;           /* títulos */
+  --wine-deep: #18241a;
+
+  --bg-1: #fafbf8;
+  --bg-2: #f1f5ee;
+  --bg-3: #e3ecdf;
+  --bg-4: #4b6a44;
+  --bg-5: #3f5c3a;
+  --bg-6: #344d31;
+  --bg-7: #213320;
+
+  --text: #232b21;
+  --text-muted: #505c4d;
+  --text-on-dark: #f5f9f3;
+  --text-on-dark-muted: #dbe7d6;
+  --line: #dde6d8;
+
+  --font-title: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 18px;
+  --radius-lg: 28px;
+  --shadow: 0 10px 30px rgba(35, 51, 31, .12);
+  --container: 1160px;
+  --section-y: clamp(44px, 5vw, 68px);
+}
